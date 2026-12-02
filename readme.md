@@ -79,8 +79,7 @@ Thời gian chạy khoảng 1 giờ. Không dừng giữa chừng (Ctrl+C) vì b
 - Báo cáo HTML: `reports/report.html` (mở bằng trình duyệt).
 - Báo cáo XML: `reports/results.xml`.
 - Ảnh chụp, video: thư mục `screenshots/`.
-- Trên Google Drive: *[DÁN LINK THƯ MỤC DRIVE]*
-
+- Trên Google Drive: https://drive.google.com/drive/folders/11dM_c2YH-HVKXUgnnFT0UKyFbsEiche8
 ## 10. Ghi chú về kết quả
 - Test Case **Skipped** (294) là các TC chưa tự động hóa hoặc thiếu điều kiện tiền đề (tài khoản ESS/Supervisor, Leave Entitlement). Skipped không được tính là Pass.
 - Test Case **Fail** (27) không đồng nghĩa với 27 defect của website. Phân tích nguyên nhân nằm ở sheet "Phân tích Fail" trong file Test Case.
