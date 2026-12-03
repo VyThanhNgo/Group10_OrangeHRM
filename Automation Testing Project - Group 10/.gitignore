@@ -1,5 +1,33 @@
+# Python environment
 .venv/
-**/__pycache__/
-*.pyc
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
 .pytest_cache/
-reports/
+
+# Environment variables
+.env
+.env.*
+
+# Keep example configuration
+!.env.example
+
+# Playwright
+auth/
+test-results/
+playwright-report/
+
+# Coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

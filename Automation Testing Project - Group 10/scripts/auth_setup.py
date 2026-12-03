@@ -19,8 +19,8 @@ except ImportError:
     pass
 
 BASE_URL = os.getenv("BASE_URL", "https://opensource-demo.orangehrmlive.com")
-USER = os.getenv("ADMIN_USER", "Admin")
-PASSWORD = os.getenv("ADMIN_PASS", "admin123")
+USER = os.getenv("ADMIN_USERNAME") or os.getenv("ADMIN_USER", "Admin")
+PASSWORD = os.getenv("ADMIN_PASSWORD") or os.getenv("ADMIN_PASS", "admin123")
 OUT = ROOT / "auth" / "admin.json"
 
 

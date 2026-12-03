@@ -26,7 +26,7 @@ Group10_OrangeHRM_Playwright/
 │   │   ├── test_time_create_timesheet.py      # Tạo timesheet                  (OHRM-TIM-F1)
 │   │   ├── test_time_search_timesheet.py      # Tra cứu timesheet              (OHRM-TIM-F2)
 │   │   └── test_time_submit_process_timesheet.py # Gửi và xử lý timesheet      (OHRM-TIM-F3)
-│   └── 05_Huynh_Thi_Ngoc_Tram_Recruitment/
+│   └── 05_Huynh_Thi_Ngoc_Tran_Recruitment/
 │       ├── test_recruitment_manage_vacancy.py          # Quản lý Vacancy       (OHRM-REC-F1)
 │       ├── test_recruitment_manage_candidate.py        # Quản lý Candidate     (OHRM-REC-F2)
 │       └── test_recruitment_update_candidate_status.py # Quản lý trạng thái    (OHRM-REC-F3)
@@ -58,3 +58,9 @@ Group10_OrangeHRM_Playwright/
 - Test chưa viết được gắn `@pytest.mark.skip(reason=...)` (hiện SKIPPED); viết xong thì bỏ dòng skip và thêm thân hàm.
 - Mỗi test là một hàm `test_<ID>(page)`; Steps / Expected nằm trong marker `@pytest.mark.tc(...)` phía trên hàm.
 - Chạy riêng phần mình: `pytest tests/01_Ngo_Thanh_Vy_Admin --headed` (đổi tên thư mục cho đúng thành viên).
+
+## Cập nhật gói hoàn chỉnh
+- `docs/legacy/admin_all_in_one_selenium_legacy.py`: lưu bản Selenium/unittest cũ để tham khảo; file đã được chuyển ra ngoài `tests/` để pytest không thu thập nhầm.
+- `docs/testcases_source/`: lưu 3 tài liệu test case F13, F14, F15 được cung cấp để đối chiếu nội dung và ID.
+- `tests/01_Ngo_Thanh_Vy_Admin/test_admin_system_category.py`: chứa 27 test Playwright F15; dữ liệu có tiền tố `G10TV5` và fixture chỉ dọn bản ghi do F15 tạo.
+- `auth/admin.json` và `.env` không được đóng gói vì đây là file phiên đăng nhập/cấu hình cục bộ. Khi chạy, project tự tạo `auth/admin.json`; hãy tạo `.env` từ `.env.example` nếu cần đổi cấu hình.

@@ -39,7 +39,7 @@ Automation Testing Project - Group 10/
 │   │   ├── test_time_create_timesheet.py      # Tạo timesheet                  (OHRM-TIM-F1)
 │   │   ├── test_time_search_timesheet.py      # Tra cứu timesheet              (OHRM-TIM-F2)
 │   │   └── test_time_submit_process_timesheet.py # Gửi và xử lý timesheet      (OHRM-TIM-F3)
-│   └── 05_Huynh_Thi_Ngoc_Tram_Recruitment/
+│   └── 05_Huynh_Thi_Ngoc_Tran_Recruitment/
 │       ├── test_recruitment_manage_vacancy.py    # Quản lý Vacancy               (OHRM-REC-F1)
 │       ├── test_recruitment_manage_candidate.py  # Quản lý Candidate             (OHRM-REC-F2)
 │       └── test_recruitment_update_candidate_status.py # Quản lý trạng thái    (OHRM-REC-F3)
