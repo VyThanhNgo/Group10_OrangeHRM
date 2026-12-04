@@ -1,0 +1,28 @@
+GROUP 10 – SOFTWARE TESTING – FINAL PROJECT
+Website kiểm thử: OrangeHRM 5.x Demo
+
+1. GitHub Repository URL:
+   https://github.com/VyThanhNgo/Group10_OrangeHRM
+
+2. Google Sheets – Test Cases URL (Function Analysis, Test Scenarios, Test Cases, Test Report):
+   https://docs.google.com/spreadsheets/d/1LTbbxR0_am8IjtFjugBCHwT9b7hkSQwE/edit?gid=1523300876#gid=1523300876
+
+3. Google Sheets – Task Assignment & Progress URL:
+   https://docs.google.com/spreadsheets/d/1_8XD9cZvZW5ghHazpdGT5yaCH1u8EWf7iQ6JTBed0sU/edit?gid=1576918433#gid=1576918433
+
+4. Google Sheets – Defect List URL (Group10_Defects):
+   https://docs.google.com/spreadsheets/d/1iooDY2ROTH38RsftXI26-JFHiKTdmpwZ/edit?gid=870485728#gid=870485728
+5. Google Slides – Final Presentation URL:
+
+6. Google Drive – Test Report & Evidence URL:
+   https://drive.google.com/drive/folders/11dM_c2YH-HVKXUgnnFT0UKyFbsEiche8
+
+7. Website URL được chọn để kiểm thử:
+   https://opensource-demo.orangehrmlive.com
+
+8. Danh sách thành viên và GitHub Username:
+   - Ngô Thanh Vy (Nhóm trưởng) – 23130393 – Admin (F13–F15)           – GitHub: VyThanhNgo
+   - Phan Thị Huỳnh Như        – 23130224 – PIM (F01–F03)              – GitHub: 23130224-PhanThiHuynhNhu
+   - Nguyễn Gia Hân            – 23130089 – Leave (F04–F06)            – GitHub: Nguyen-Gia-Han89
+   - Nguyễn Thị Hồng Châu      – 23130029 – Time (F07–F09)             – GitHub: HngChau
+   - Huỳnh Thị Ngọc Trân       – 23130342 – Recruitment (F10–F12)      – GitHub: Tran-CT
