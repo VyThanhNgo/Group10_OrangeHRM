@@ -1,0 +1,17 @@
+GROUP 10 – OrangeHRM – Software Testing Final Project
+(Điền link thật rồi kiểm tra chế độ Public / cấp quyền cho giảng viên trước khi nộp)
+
+1. GitHub Repository URL: https://github.com/VyThanhNgo/Group10_OrangeHRM
+2. Google Sheets – Test Cases URL: https://docs.google.com/spreadsheets/d/1LTbbxR0_am8IjtFjugBCHwT9b7hkSQwE/edit?gid=1626037252#gid=1626037252
+3. Google Sheets – Task Assignment & Progress URL: https://docs.google.com/spreadsheets/d/1_8XD9cZvZW5ghHazpdGT5yaCH1u8EWf7iQ6JTBed0sU/edit?gid=1555144940#gid=1555144940
+4. Google Sheets – Defect List URL: https://docs.google.com/spreadsheets/d/1iooDY2ROTH38RsftXI26-JFHiKTdmpwZ/edit?gid=1822042211#gid=1822042211
+5. Google Slides – Final Presentation URL: https://drive.google.com/drive/folders/1-CphC1goThXRizn8earPUsghYwS8CESs
+6. Google Drive – Test Report & Evidence URL: https://drive.google.com/drive/folders/11dM_c2YH-HVKXUgnnFT0UKyFbsEiche8
+7. Website được kiểm thử: https://opensource-demo.orangehrmlive.com
+
+8. Thành viên & GitHub Username:
+   - Phan Thị Huỳnh Như   – 23130224 – <23130224_PhanThiHuynhNhu>
+   - Nguyễn Gia Hân       – 23130089 – <23130089_NguyenGiaHan>
+   - Nguyễn Thị Hồng Châu – 23130029 – <23130029_NguyenThiHongChau>
+   - Huỳnh Thị Ngọc Trân  – 23130342 – <23130342_HuynhThiNgocTran>
+   - Ngô Thanh Vy         – 23130393 – <23130393_NgoThanhVy>

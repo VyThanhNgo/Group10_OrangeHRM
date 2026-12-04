@@ -1,0 +1,7 @@
+URL: about:blank
+BUTTONS:
+INPUTS:
+ERRORS/TOAST:
+LISTBOX:
+HTML:
+<body></body>
