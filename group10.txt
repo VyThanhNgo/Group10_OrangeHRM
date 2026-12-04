@@ -1,5 +1,4 @@
 GROUP 10 – OrangeHRM – Software Testing Final Project
-(Điền link thật rồi kiểm tra chế độ Public / cấp quyền cho giảng viên trước khi nộp)
 
 1. GitHub Repository URL: https://github.com/VyThanhNgo/Group10_OrangeHRM
 2. Google Sheets – Test Cases URL: https://docs.google.com/spreadsheets/d/1LTbbxR0_am8IjtFjugBCHwT9b7hkSQwE/edit?gid=1626037252#gid=1626037252
