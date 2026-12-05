@@ -5,9 +5,9 @@ GROUP 10 – OrangeHRM – Software Testing Final Project
 3. Google Sheets – Task Assignment & Progress URL: https://docs.google.com/spreadsheets/d/1_8XD9cZvZW5ghHazpdGT5yaCH1u8EWf7iQ6JTBed0sU/edit?gid=1555144940#gid=1555144940
 4. Google Sheets – Defect List URL: https://docs.google.com/spreadsheets/d/1iooDY2ROTH38RsftXI26-JFHiKTdmpwZ/edit?gid=1822042211#gid=1822042211
 5. Google Slides – Final Presentation URL: https://www.canva.com/design/DAHcwYWH0zc/vqMbcVo4JIbrSrgIqTJgBQ/edit
-6. Google Drive – Test Report & Evidence URL: https://drive.google.com/drive/folders/11dM_c2YH-HVKXUgnnFT0UKyFbsEiche
+6. Google Drive – Test Report & Evidence URL: https://drive.google.com/drive/folders/11dM_c2YH-HVKXUgnnFT0UKyFbsEiche8?hl=vi
 7. FunctionAnalysis doc: https://docs.google.com/document/d/1sBpFRvmD2n29Aulcw0GFVpUL-5opGsng9JSylzf0iak/edit?tab=t.0
-7. Website được kiểm thử: https://opensource-demo.orangehrmlive.com
+8. Website được kiểm thử: https://opensource-demo.orangehrmlive.com
 
 8. Thành viên & GitHub Username:
    - Phan Thị Huỳnh Như   – 23130224 – <23130224_PhanThiHuynhNhu>
